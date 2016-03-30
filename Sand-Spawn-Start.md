@@ -19,4 +19,4 @@ Saturation in 1.9 allows for regeneration with the cactus fruit.
 ![](https://github.com/Bartz24/SkyResources/blob/master/src/main/resources/assets/skyresources/textures/items/redSandstoneInfusionStone.png)
 The next step is to craft the Red Sandstone Infusion Stone.
 
-Now you can duplicate cactus through [[Life Infusion|WikiLink]].
+Now you can duplicate cactus through [[Life Infusion|Life Infusion]].
