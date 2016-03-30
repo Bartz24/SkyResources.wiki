@@ -1,0 +1,1 @@
+The fluid dropper will pull fluids from "tanks" next to the dropper and place the source below it when it has enough.
