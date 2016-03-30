@@ -8,7 +8,7 @@ Dirt Spawn (NOT IMPLEMENTED)
 
 Sand Spawn
 
-![](https://github.com/Bartz24/SkyResources/blob/master/pics/sand.png)
+![](https://github.com/Bartz24/SkyResources/blob/master/pics/sandPlatform.png)
 
 Snow Spawn (NOT IMPLEMENTED)
 
