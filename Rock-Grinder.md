@@ -1,2 +1,2 @@
-![](https://github.com/Bartz24/SkyResources/blob/master/src/main/resources/assets/skyresources/textures/items/stoneGrinder.png)
+![](https://github.com/Bartz24/SkyResources/blob/master/src/main/resources/assets/skyresources/textures/items/stoneRockGrinder.png)
 The rock grinder allows for the player to break cobblestone down into sand, and sandstone down into gravel.
