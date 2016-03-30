@@ -1,4 +1,4 @@
-There are 3 world spawn types.
+There are 3 world spawn types that are randomly selected on world creation.
 
 NOTE: The only working spawn platform is the desert spawn.
 
