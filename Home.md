@@ -10,3 +10,5 @@ The mod is currently is **ALPHA**.
 Depending on the platform spawn you get, the path will be different.
 
 [[World Spawn Types|World Spawn]]
+
+You can also look at the flowcharts [[here|Flowchart Guide]]
