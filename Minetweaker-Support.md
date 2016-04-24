@@ -1,25 +1,48 @@
 Sky Resources adds Minetweaker/CraftTweaker support.
 
-//Combustion
-//OutputStack, heatNeeded, inputStacks
-mods.skyresources.combustion.addRecipe(<minecraft:dirt> * 16, 200, <minecraft:cobblestone> * 3, <minecraft:sand>);
-//OutputStack
-mods.skyresources.combustion.removeRecipe(<minecraft:diamond>);
+`//Combustion`
 
-//Concentrator
-//OutputBlock, heatNeeded, inputBlock, inputStack
-mods.skyresources.concentrator.addRecipe(<minecraft:dirt>, 200, <minecraft:cobblestone>, <minecraft:diamond>);
-//OutputBlock
-mods.skyresources.concentrator.removeRecipe(<minecraft:iron_ore>);
+`//OutputStack, heatNeeded, inputStacks`
 
-//Infusion
-//OutputStack, healthNeeded, inputBlock, inputStack
-mods.skyresources.infusion.addRecipe(<minecraft:dirt> * 16, 20, <minecraft:cobblestone>, <minecraft:blaze_powder>);
-//OutputStack
-mods.skyresources.infusion.removeRecipe(<minecraft:dirt:1>);
+`mods.skyresources.combustion.addRecipe(<minecraft:dirt> * 16, 200, <minecraft:cobblestone> * 3, <minecraft:sand>);`
 
-//Rock Grinder
-//OutputStack, inputBlock, oreDictionaryCheck
-mods.skyresources.rockgrinder.addRecipe(<minecraft:dirt> * 16, <minecraft:stone>, true);
-//OutputStack
-mods.skyresources.rockgrinder.removeRecipe(<minecraft:sand>);
+`//OutputStack`
+
+`mods.skyresources.combustion.removeRecipe(<minecraft:diamond>);`
+
+` `
+
+`//Concentrator`
+
+`//OutputBlock, heatNeeded, inputBlock, inputStack`
+
+`mods.skyresources.concentrator.addRecipe(<minecraft:dirt>, 200, <minecraft:cobblestone>, <minecraft:diamond>);`
+
+`//OutputBlock`
+
+`mods.skyresources.concentrator.removeRecipe(<minecraft:iron_ore>);`
+
+` `
+
+`//Infusion`
+
+`//OutputStack, healthNeeded, inputBlock, inputStack`
+
+`mods.skyresources.infusion.addRecipe(<minecraft:dirt> * 16, 20, <minecraft:cobblestone>, <minecraft:blaze_powder>);`
+
+`//OutputStack`
+
+`mods.skyresources.infusion.removeRecipe(<minecraft:dirt:1>);`
+
+` `
+
+`//Rock Grinder`
+
+`//OutputStack, inputBlock, oreDictionaryCheck`
+
+`mods.skyresources.rockgrinder.addRecipe(<minecraft:dirt> * 16, <minecraft:stone>, true);`
+
+`//OutputStack`
+
+`mods.skyresources.rockgrinder.removeRecipe(<minecraft:sand>);`
+
