@@ -1,7 +1,7 @@
 **The beginning of the sand spawn requires some cactus. **
 
-Current Recipe for cactus needles:
-1 Cactus = 8 Cactus Needles
+Current Way to get cactus needles:
+Sneak Right-click a cactus
 
 **Make sure you keep at least one cactus to grow.**
 
