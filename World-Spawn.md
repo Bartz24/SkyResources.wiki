@@ -6,7 +6,7 @@ Dirt Spawn (NOT IMPLEMENTED)
 
 ![](https://github.com/Bartz24/SkyResources/blob/master/pics/dirt.png)
 
-Sand Spawn
+[[Sand Spawn||Sand Spawn Start]]
 
 ![](https://github.com/Bartz24/SkyResources/blob/master/pics/sandPlatform.png)
 
