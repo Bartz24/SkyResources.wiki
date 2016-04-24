@@ -3,3 +3,10 @@ The Sky Resources mod allows players to survive in the sky and obtain all of the
 The mod is currently is **ALPHA**.
 
 **JEI (Just Enough Items) is highly recommended for recipes and descriptions in-game.**
+
+
+# Getting Started
+
+Depending on the platform spawn you get, the path will be different.
+
+[[World Spawn Types|World Spawn]]
