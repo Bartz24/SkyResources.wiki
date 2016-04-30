@@ -46,6 +46,7 @@ Sky Resources adds Minetweaker/CraftTweaker support.
 
 `mods.skyresources.rockgrinder.removeRecipe(<minecraft:sand>);`
 
+` `
 
 `//Freezer`
 
@@ -57,6 +58,7 @@ Sky Resources adds Minetweaker/CraftTweaker support.
 
 `mods.skyresources.freezer.removeRecipe(<minecraft:dirt:1>);`
 
+` `
 
 `//Heat Sources`
 
