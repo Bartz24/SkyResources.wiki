@@ -12,4 +12,4 @@ Dirt Spawn (NOT IMPLEMENTED)
 
 Snow Spawn (NOT IMPLEMENTED)
 
-![](https://github.com/Bartz24/SkyResources/blob/master/pics/snow.png)
+![](https://github.com/Bartz24/SkyResources/blob/master/pics/snowSpawn.png)
