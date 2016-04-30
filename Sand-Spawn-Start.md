@@ -27,3 +27,5 @@ This also allows for the player to turn a **Cactus Fruit On A Needle** with bloo
 Coarse dirt is obtained through [[Life Infusion|Life Infusion]] by infusing red sand with 4 cactus fruit.
 
 Now the player has wood and saplings.
+
+![](https://github.com/Bartz24/SkyResources/blob/master/pics/sandPlatformFlowchart.PNG)
