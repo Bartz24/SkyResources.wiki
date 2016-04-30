@@ -46,3 +46,25 @@ Sky Resources adds Minetweaker/CraftTweaker support.
 
 `mods.skyresources.rockgrinder.removeRecipe(<minecraft:sand>);`
 
+
+`//Freezer`
+
+`//OutputStack, inputStack, ticks`
+
+`mods.skyresources.freezer.addRecipe(<minecraft:diamond>, <minecraft:stone>, 1200);`
+
+`//OutputStack`
+
+`mods.skyresources.freezer.removeRecipe(<minecraft:dirt:1>);`
+
+
+`//Heat Sources`
+
+`//heatBlock, heatValue`
+
+`mods.skyresources.heatsources.addHeatSource(<minecraft:obsidian>, 10);`
+
+`//OutputStack`
+
+`mods.skyresources.heatsources.removeHeatSource(<minecraft:torch>);`
+
