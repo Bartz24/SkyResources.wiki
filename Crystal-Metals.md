@@ -1,5 +1,5 @@
 ![](https://github.com/Bartz24/SkyResources/blob/master/src/main/resources/assets/skyresources/textures/items/metalCrystal.png)
-Metal crystals are first obtained through [[Combustion||Combustion Heater]].
+Metal crystals are first obtained through [[Combustion|Combustion Heater]].
 
 #Crucible
 ![](https://github.com/Bartz24/SkyResources/blob/master/src/main/resources/assets/skyresources/textures/items/crucible.png)
