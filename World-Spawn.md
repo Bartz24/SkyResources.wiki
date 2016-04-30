@@ -10,6 +10,6 @@ Dirt Spawn (NOT IMPLEMENTED)
 
 ![](https://github.com/Bartz24/SkyResources/blob/master/pics/sandPlatform.png)
 
-Snow Spawn (NOT IMPLEMENTED)
+[[Snow Spawn|Snow Spawn Start]]
 
 ![](https://github.com/Bartz24/SkyResources/blob/master/pics/snowSpawn.png)
