@@ -21,3 +21,6 @@ Putting Very Heavy Snow into a [[Mini Freezer|Freezer]] will give **Coarse Dirt*
 The next step is to craft a **Spruce Sapling** with dirt, pumpkin seeds, and bonemeal.
 
 Now the player has wood and saplings.
+
+
+![](https://github.com/Bartz24/SkyResources/blob/master/pics/snowPlatformFlowchart.PNG)
