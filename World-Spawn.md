@@ -2,14 +2,14 @@ There are 3 world spawn types that are randomly selected (or set in the config) 
 
 NOTE: The only working spawn islands are the sand and snow spawns.
 
-Dirt Spawn (NOT IMPLEMENTED)
-
-![](https://github.com/Bartz24/SkyResources/blob/master/pics/dirt.png)
-
-[[Sand Spawn|Sand Spawn Start]]
+#[[Sand Spawn|Sand Spawn Start]]
 
 ![](https://github.com/Bartz24/SkyResources/blob/master/pics/sandPlatform.png)
 
-[[Snow Spawn|Snow Spawn Start]]
+#[[Snow Spawn|Snow Spawn Start]]
 
 ![](https://github.com/Bartz24/SkyResources/blob/master/pics/snowSpawn.png)
+
+Dirt Spawn (NOT IMPLEMENTED)
+
+![](https://github.com/Bartz24/SkyResources/blob/master/pics/dirt.png)
