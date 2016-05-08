@@ -10,7 +10,7 @@ Grab a pumpkin and make a snow golem.
 Create a [[Mini Freezer|Freezer]] to turn snowballs into heavy snowballs.
 
 ![](https://github.com/Bartz24/SkyResources/blob/master/src/main/resources/assets/skyresources/textures/items/heavySnowball.png)
-The Heavy Snowball deals some damage to entities and is thrown like a normal snowball.
+The Heavy Snowball deals some damage (more than a snowball) to entities and is thrown like a normal snowball.
 
 Next step is to make a mob spawner and gather some bones and rotten flesh.
 
