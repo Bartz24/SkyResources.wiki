@@ -9,7 +9,7 @@ The mod is currently is **ALPHA**.
 
 Depending on the platform spawn you get, the path will be different.
 
-There are currently 2 stages in the progression of the mod.
+There are currently 2 stages in the progression of the mod, and 5 total stages planned.
 
 * Stage 1 has different starts.
 * Stage 2 rejoins the paths for metals and basic resources.
