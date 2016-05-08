@@ -1,4 +1,6 @@
-There are 3 world spawn types that are randomly selected (or set in the config) on world creation.
+Spawn is a 3x3x2 platform of bedrock at (0, 0).
+
+There are 3 world spawn types that are randomly selected (or set in the config) when using the command /platform create.
 
 NOTE: The only working spawn islands are the sand and snow spawns.
 
