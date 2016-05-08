@@ -15,7 +15,7 @@ There are currently 2 stages in the progression of the mod.
 * Stage 2 rejoins the paths for metals and basic resources.
 * **Stage 3 will branch off again and get into more advanced processes.**
 * **Stage 3.5 will allow for paths to cross and work together (Using basics of secondary processes).**
-* **Stage 4 will allow for the player to have access to all "talents".**
+* **Stage 4 will allow for the player to have access to all "processes".**
 * **Stage 5 will be something really advanced and interesting.  I don't know yet.**
 
 [[World Spawn Types|World Spawn]]
