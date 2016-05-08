@@ -1,7 +1,21 @@
-[[Home|Home]]
+* [[Home|Home]]
+* [[Flowcharts|Flowchart Guide]]
+* [[Minetweaker|Minetweaker Support]]
+
 # Stage 1
 [[World Start|World Spawn]]
 
-[[Sand|Sand Spawn Start]]
+##[[Sand|Sand Spawn Start]]
+* [[Life Infusion|Life Infusion]]
 
-[[Snow|Snow Spawn Start]]
+##[[Snow|Snow Spawn Start]]
+* [[Freezer|Freezer]]
+
+
+# Stage 2
+* [[Water Extractor|Water Extractor]]
+* [[Rock Grinder|Rock Grinder]]
+* [[Combustion Heater|Combustion Heater]]
+* [[Metal Creation|Crystal Metals]]
+* [[Fluid Dropper|Fluid Dropper]]
+* [[Lava and Blaze Powder Block|Lava and Blaze Powder Block]]
