@@ -41,7 +41,7 @@ The fluid will be condensing if smoke particles appear.
 
 **Fluids will not condense if there isn't an ingot available in ore dictionary.**
 
-#Concentrator||Concentrator
+#Concentrator
 
 The concentrator is an advanced metal creation process.
 
