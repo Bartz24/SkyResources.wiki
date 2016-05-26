@@ -5,7 +5,7 @@ Metal crystals are first obtained through [[Combustion|Combustion Heater]].
 ![](https://github.com/Bartz24/SkyResources/blob/master/src/main/resources/assets/skyresources/textures/items/crucible.png)
 A Crucible is then used to melt the shards into their **dirty** liquid form.
 
-**The crucible requires a heat source underneath it.**
+**The crucible requires a [[heat source|Heat Sources]] underneath it.**
 Better heat sources melt faster.
 
 The fluid form can then be picked up with a bucket and placed down in the world.
@@ -20,7 +20,7 @@ A Purification Vessel can be used to convert dirty crystal fluids to their clean
 
 **Since the vessel requires iron, you must skip over this before getting iron.**
 
-**The purification vessel requires a heat source underneath it.**
+**The purification vessel requires a [[heat source|Heat Sources]] underneath it.**
 Better heat sources melt faster.
 
 **The rarer the metal, the longer it takes the clean fluid and is more likely to run out and disappear.**
@@ -32,7 +32,7 @@ An Alchemical Condenser can be placed underneath the fluid, and while it's not f
 
 If the fluid is in its dirty variant, it will take twice as long.
 
-**The crucible requires a heat source underneath it.**
+**The crucible requires a [[heat source|Heat Sources]] underneath it.**
 Better heat sources condense faster.
 
 The fluid will be condensing if smoke particles appear.
