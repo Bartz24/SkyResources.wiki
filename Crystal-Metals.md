@@ -40,3 +40,5 @@ The fluid will be condensing if smoke particles appear.
 **The rarer the metal, the longer it takes.**
 
 **Fluids will not condense if there isn't an ingot available in ore dictionary.**
+
+#[[Concentrator||Concentrator]]
