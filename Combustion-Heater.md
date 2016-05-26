@@ -16,7 +16,7 @@ This pictures shows valid multiblock structures.
 #Crafting Process
 
 * Drop **1 set** of items into the air block above.
-* Activate with a redstone pulse to craft (Ex: button).
+* Activate the heater with a redstone pulse to craft (Ex: button).
 
 **The heaters require a fuel to heat up and loses heat when crafting and multiblock is invalid.**
 
