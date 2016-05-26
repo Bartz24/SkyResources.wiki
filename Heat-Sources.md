@@ -6,4 +6,4 @@ These can be viewed in JEI by scrolling through the categories at the top.
 * Lava Source(x15)
 * Flowing Lava(x10)
 * Fire(x20)
-* Obsidian(x12) **1.9.4 only**
+* Obsidian(x12) **MC 1.9.4 only**
