@@ -5,10 +5,10 @@
 # Stage 1
 [[World Start|World Spawn]]
 
-##[[Sand|Sand Spawn Start]]
+##[[Sand (Link)|Sand Spawn Start]]
 * [[Life Infusion|Life Infusion]]
 
-##[[Snow|Snow Spawn Start]]
+##[[Snow (Link)|Snow Spawn Start]] 
 * [[Freezer|Freezer]]
 
 
