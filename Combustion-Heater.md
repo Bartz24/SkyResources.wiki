@@ -15,7 +15,8 @@ This pictures shows valid multiblock structures.
 
 #Crafting Process
 
-Drop **1 set** of items into the air block above and activate with a redstone signal to craft.
+* Drop **1 set** of items into the air block above.
+* Activate with a redstone signal to craft.
 
 **The heaters require a fuel to heat up and loses heat when crafting and multiblock is invalid.**
 
