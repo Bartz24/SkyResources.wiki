@@ -19,3 +19,4 @@
 * [[Metal Creation|Crystal Metals]]
 * [[Fluid Dropper|Fluid Dropper]]
 * [[Lava and Blaze Powder Block|Lava and Blaze Powder Block]]
+* [[Heat Sources|Heat Sources]]
