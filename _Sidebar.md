@@ -20,3 +20,8 @@
 * [[Fluid Dropper|Fluid Dropper]]
 * [[Lava and Blaze Powder Block|Lava and Blaze Powder Block]]
 * [[Heat Sources|Heat Sources]]
+* [[Gem Production|Gem Production]]
+
+# Stage 3
+* [[Alchemical Items|Alchemical Items]]
+* [[Multiblock Freezer|Freezer]]
