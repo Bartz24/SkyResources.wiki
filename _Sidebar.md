@@ -20,6 +20,7 @@
 * [[Metal Creation|Crystal Metals]]
 * [[Fluid Dropper|Fluid Dropper]]
 * [[Lava and Blaze Powder Block|Lava and Blaze Powder Block]]
+* [[Plant Matter|Plant Matter]]
 * [[Heat Sources|Heat Sources]]
 * [[Gem Production|Gem Production]]
 
