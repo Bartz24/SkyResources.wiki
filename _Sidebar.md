@@ -1,6 +1,7 @@
 * [[Home|Home]]
 * [[Flowcharts|Flowchart Guide]]
-* [[Minetweaker|Minetweaker Support]]
+* [[Minetweaker (NOT in 1.9.4)|Minetweaker Support]]
+* [[Commands|Commands]]
 
 # Stage 1
 [[World Start|World Spawn]]
