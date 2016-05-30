@@ -1,72 +1,72 @@
 Sky Resources adds Minetweaker/CraftTweaker support.
 
-`//Combustion`
+> `//Combustion`
 
-`//OutputStack, heatNeeded, inputStacks`
+> `//OutputStack, heatNeeded, inputStacks`
 
-`mods.skyresources.combustion.addRecipe(<minecraft:dirt> * 16, 200, <minecraft:cobblestone> * 3, <minecraft:sand>);`
+> `mods.skyresources.combustion.addRecipe(<minecraft:dirt> * 16, 200, <minecraft:cobblestone> * 3, <minecraft:sand>);`
 
-`//OutputStack`
+> `//OutputStack`
 
-`mods.skyresources.combustion.removeRecipe(<minecraft:diamond>);`
+> `mods.skyresources.combustion.removeRecipe(<minecraft:diamond>);`
 
-` `
+> ` `
 
-`//Concentrator`
+> `//Concentrator`
 
-`//OutputBlock, heatNeeded, inputBlock, inputStack`
+> `//OutputBlock, heatNeeded, inputBlock, inputStack`
 
-`mods.skyresources.concentrator.addRecipe(<minecraft:dirt>, 200, <minecraft:cobblestone>, <minecraft:diamond>);`
+> `mods.skyresources.concentrator.addRecipe(<minecraft:dirt>, 200, <minecraft:cobblestone>, <minecraft:diamond>);`
 
-`//OutputBlock`
+> `//OutputBlock`
 
-`mods.skyresources.concentrator.removeRecipe(<minecraft:iron_ore>);`
+> `mods.skyresources.concentrator.removeRecipe(<minecraft:iron_ore>);`
 
-` `
+> ` `
 
-`//Infusion`
+> `//Infusion`
 
-`//OutputStack, healthNeeded, inputBlock, inputStack`
+> `//OutputStack, healthNeeded, inputBlock, inputStack`
 
-`mods.skyresources.infusion.addRecipe(<minecraft:dirt> * 16, 20, <minecraft:cobblestone>, <minecraft:blaze_powder>);`
+> `mods.skyresources.infusion.addRecipe(<minecraft:dirt> * 16, 20, <minecraft:cobblestone>, <minecraft:blaze_powder>);`
 
-`//OutputStack`
+> `//OutputStack`
 
-`mods.skyresources.infusion.removeRecipe(<minecraft:dirt:1>);`
+> `mods.skyresources.infusion.removeRecipe(<minecraft:dirt:1>);`
 
-` `
+> ` `
 
-`//Rock Grinder`
+> `//Rock Grinder`
 
-`//OutputStack, inputBlock, oreDictionaryCheck`
+> `//OutputStack, inputBlock, oreDictionaryCheck`
 
-`mods.skyresources.rockgrinder.addRecipe(<minecraft:dirt> * 16, <minecraft:stone>, true);`
+> `mods.skyresources.rockgrinder.addRecipe(<minecraft:dirt> * 16, <minecraft:stone>, true);`
 
-`//OutputStack`
+> `//OutputStack`
 
-`mods.skyresources.rockgrinder.removeRecipe(<minecraft:sand>);`
+> `mods.skyresources.rockgrinder.removeRecipe(<minecraft:sand>);`
 
-` `
+> ` `
 
-`//Freezer`
+> `//Freezer`
 
-`//OutputStack, inputStack, ticks`
+> `//OutputStack, inputStack, ticks`
 
-`mods.skyresources.freezer.addRecipe(<minecraft:diamond>, <minecraft:stone>, 1200);`
+> `mods.skyresources.freezer.addRecipe(<minecraft:diamond>, <minecraft:stone>, 1200);`
 
-`//OutputStack`
+> `//OutputStack`
 
-`mods.skyresources.freezer.removeRecipe(<minecraft:dirt:1>);`
+> `mods.skyresources.freezer.removeRecipe(<minecraft:dirt:1>);`
 
-` `
+> ` `
 
-`//Heat Sources`
+> `//Heat Sources`
 
-`//heatBlock, heatValue`
+> `//heatBlock, heatValue`
 
-`mods.skyresources.heatsources.addHeatSource(<minecraft:obsidian>, 10);`
+> `mods.skyresources.heatsources.addHeatSource(<minecraft:obsidian>, 10);`
 
-`//OutputStack`
+> `//OutputStack`
 
-`mods.skyresources.heatsources.removeHeatSource(<minecraft:torch>);`
+> `mods.skyresources.heatsources.removeHeatSource(<minecraft:torch>);`
 
