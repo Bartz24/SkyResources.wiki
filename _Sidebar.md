@@ -1,6 +1,6 @@
 * [[Home|Home]]
 * [[Flowcharts|Flowchart Guide]]
-* [[Minetweaker (NOT in 1.9.4)|Minetweaker Support]]
+* [[Minetweaker|Minetweaker Support]]
 * [[Commands|Commands]]
 
 # Stage 1
