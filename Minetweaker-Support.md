@@ -66,7 +66,7 @@ Sky Resources adds Minetweaker/CraftTweaker support.
 
 `mods.skyresources.heatsources.addHeatSource(<minecraft:obsidian>, 10);`
 
-`//OutputStack`
+`//OutputStack (Doesn't work with blocks that don't have an item form)` 
 
 `mods.skyresources.heatsources.removeHeatSource(<minecraft:torch>);`
 
