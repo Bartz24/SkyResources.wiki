@@ -1,4 +1,4 @@
-The freezer will freeze each stack of items as long as the stack is **only the amount needed (no more, no less).**
+The freezer will freeze each set of items as long as they are **only the amount needed (no more, no less), which is shown in JEI.**
 
 # Mini Freezer
 
