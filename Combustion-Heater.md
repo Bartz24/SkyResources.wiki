@@ -9,9 +9,9 @@ Iron and Wood
 This pictures shows valid multiblock structures.
 **The middle is an air block and the bottom is the heater.**
 
-**Iron heater accepts blocks that are made out of iron and stone to be used for the structure.**
-
-**Wooden heater accepts blocks that are made out of wood to be used for the structure.**
+* **Iron heater accepts blocks that are made out of iron and stone to be used for the structure.**
+* **Wooden heater accepts blocks that are made out of wood to be used for the structure.**
+* **Fuels with high burn times will not work in the wooden heater.**
 
 #Crafting Process
 
