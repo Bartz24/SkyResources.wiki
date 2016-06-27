@@ -4,6 +4,8 @@ The mod is currently is **ALPHA**.
 
 **JEI (Just Enough Items) is highly recommended for recipes and descriptions in-game.**
 
+**The wiki will soon be discontinued in favor of an in-game guide.**
+
 
 # Getting Started
 
