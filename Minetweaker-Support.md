@@ -1,4 +1,4 @@
-Sky Resources adds Minetweaker/CraftTweaker support.
+Sky Resources adds Minetweaker/CraftTweaker support. This will be updated to latest version.
 
 `//Combustion`
 
