@@ -4,7 +4,7 @@ The Sky Resources mod allows players to survive in the sky and obtain all of the
 
 **The wiki is discontinued in favor of an in-game guide.**
 
-**This wiki only provides information up until the 0.6.X Alpha versions of Sky Resources**
+### **This wiki only provides information up until the 0.6.X Alpha versions of Sky Resources**
 
 
 # Getting Started
