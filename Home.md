@@ -2,7 +2,7 @@ The Sky Resources mod allows players to survive in the sky and obtain all of the
 
 **JEI (Just Enough Items) is highly recommended for recipes and descriptions in-game.**
 
-**The wiki is discontinued in favor of an in-game guide.**
+### **The wiki is discontinued in favor of an in-game guide.**
 
 ### **This wiki only provides information up until the 0.6.X Alpha versions of Sky Resources**
 
