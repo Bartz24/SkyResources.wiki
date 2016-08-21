@@ -6,6 +6,8 @@ The Sky Resources mod allows players to survive in the sky and obtain all of the
 
 ### **This wiki only provides information up until the 0.6.X Alpha versions of Sky Resources**
 
+### **The only page being supported is the [[minetweaker page|Minetweaker Support]].**
+
 
 # Getting Started
 
