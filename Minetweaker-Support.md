@@ -60,6 +60,42 @@ Sky Resources adds Minetweaker/CraftTweaker support. This will be updated to lat
 
 ` `
 
+`//Crucible`
+
+`//OutputFluid, inputStack`
+
+`mods.skyresources.crucible.addRecipe(<liquid:lava> * 400, <minecraft:stone>);`
+
+`//OutputFluid`
+
+`mods.skyresources.crucible.removeRecipe(<liquid:lava> * 200);`
+
+` `
+
+`//Water Extractor (Insert)`
+
+`//OutputBlock, waterAmount, inputBlock`
+
+`mods.skyresources.waterextractor.insert.addRecipe(<minecraft:log>, 200, <minecraft:cobblestone>);`
+
+`//OutputBlock`
+
+`mods.skyresources.waterextractor.insert.removeRecipe(<minecraft:clay>);`
+
+` `
+
+`//Water Extractor (Extract)`
+
+`//WaterAmount, inputBlock, outputBlock (optional)`
+
+`mods.skyresources.waterextractor.extract.addRecipe(1, <minecraft:sand>, <minecraft:gravel>);`
+
+`//InputBlock, waterAmount`
+
+`mods.skyresources.waterextractor.extract.removeRecipe(<minecraft:leaves>, 50);`
+
+` `
+
 `//Heat Sources`
 
 `//heatBlock, heatValue`
