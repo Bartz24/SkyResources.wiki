@@ -4,7 +4,7 @@ Sky Resources adds Minetweaker/CraftTweaker support. This will be updated to lat
 
 `//OutputStack, heatNeeded, inputStacks`
 
-`mods.skyresources.combustion.addRecipe(<minecraft:dirt> * 16, 200, <minecraft:cobblestone> * 3, <minecraft:sand>);`
+`mods.skyresources.combustion.addRecipe(<minecraft:dirt> * 16, 200, [<minecraft:cobblestone> * 3, <minecraft:sand>]);`
 
 `//OutputStack`
 
