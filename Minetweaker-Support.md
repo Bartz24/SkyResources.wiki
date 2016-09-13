@@ -38,9 +38,9 @@ Sky Resources adds Minetweaker/CraftTweaker support. This will be updated to lat
 
 `//Rock Grinder`
 
-`//OutputStack, inputBlock, oreDictionaryCheck`
+`//OutputStack, inputBlock, oreDictionaryCheck, chance (optional, 0.0-1.0)`
 
-`mods.skyresources.rockgrinder.addRecipe(<minecraft:dirt> * 16, <minecraft:stone>, true);`
+`mods.skyresources.rockgrinder.addRecipe(<minecraft:dirt> * 16, <minecraft:stone>, true, 0.5);`
 
 `//OutputStack`
 
