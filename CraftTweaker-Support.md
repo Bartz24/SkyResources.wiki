@@ -1,108 +1,59 @@
-Sky Resources adds Minetweaker/CraftTweaker support. This will be updated to latest version.
+**Sky Resources adds Minetweaker/CraftTweaker support. This will be updated to latest version (current: _1.11.2 1.6.0_).**
 
-`//Combustion`
+`Cauldron Cleaning`
 
-`//OutputStack, heatNeeded, inputStacks`
+`mods.skyresources.cauldronclean.addRecipe(ItemStack output, ItemStack input);`
 
-`mods.skyresources.combustion.addRecipe(<minecraft:dirt> * 16, 200, [<minecraft:cobblestone> * 3, <minecraft:sand>]);`
+`mods.skyresources.cauldronclean.addRecipe(ItemStack output, ItemStack input, float chance);`
 
-`//OutputStack`
+`mods.skyresources.cauldronclean.removeRecipe(ItemStack output);`
 
-`mods.skyresources.combustion.removeRecipe(<minecraft:diamond>);`
+`Combustion`
 
-` `
+`mods.skyresources.combustion.addRecipe(ItemStack output, ItemStack[] input, int temperature);`
 
-`//Concentrator`
+`mods.skyresources.combustion.removeRecipe(ItemStack output);`
 
-`//OutputBlock, heatNeeded, inputBlock, inputStack`
+`Crucible`
 
-`mods.skyresources.concentrator.addRecipe(<minecraft:dirt>, 200, <minecraft:cobblestone>, <minecraft:diamond>);`
+`mods.skyresources.crucible.addRecipe(FluidStack output, ItemStack input);`
 
-`//OutputBlock`
+`mods.skyresources.crucible.removeRecipe(ILiquidStack output);`
 
-`mods.skyresources.concentrator.removeRecipe(<minecraft:iron_ore>);`
+`Freezer`
 
-` `
+`mods.skyresources.freezer.addRecipe(ItemStack output, ItemStack input, int ticks);`
 
-`//Infusion`
+`mods.skyresources.freezer.removeRecipe(ItemStack output);`
 
-`//OutputStack, healthNeeded, inputBlock, inputStack`
+`Heat Sources (ONLY works with blocks that have an item form, JEI is buggy right now when removing/adding sources)`
 
-`mods.skyresources.infusion.addRecipe(<minecraft:dirt> * 16, 20, <minecraft:cobblestone>, <minecraft:blaze_powder>);`
+`mods.skyresources.heatsources.add(ItemStack stack, int heatValue);`
 
-`//OutputStack`
+`mods.skyresources.heatsources.remove(ItemStack stack);`
 
-`mods.skyresources.infusion.removeRecipe(<minecraft:dirt:1>);`
+`Life Infusion`
 
-` `
+`mods.skyresources.infusion.addRecipe(ItemStack output, ItemStack inputStack, ItemStack inputBlock, int health);`
 
-`//Rock Grinder`
+`mods.skyresources.infusion.removeRecipe(ItemStack output);`
 
-`//OutputStack, inputBlock, oreDictionaryCheck, chance (optional, 0.0-1.0)`
+`Rock Grinder`
 
-`mods.skyresources.rockgrinder.addRecipe(<minecraft:dirt> * 16, <minecraft:stone>, true, 0.5);`
+`mods.skyresources.rockgrinder.addRecipe(ItemStack output, ItemStack input);`
 
-`//OutputStack`
+`mods.skyresources.rockgrinder.addRecipe(ItemStack output, ItemStack input, float chance);`
 
-`mods.skyresources.rockgrinder.removeRecipe(<minecraft:sand>);`
+`mods.skyresources.rockgrinder.removeRecipe(ItemStack output);`
 
-` `
+`Water Extractor (Extract)`
 
-`//Freezer`
+`mods.skyresources.waterextractor.extract.addRecipe(int waterOut, ItemStack output, ItemStack input);`
 
-`//OutputStack, inputStack, ticks`
+`mods.skyresources.waterextractor.extract.removeRecipe(int waterOut, ItemStack output, ItemStack input);`
 
-`mods.skyresources.freezer.addRecipe(<minecraft:diamond>, <minecraft:stone>, 1200);`
+`Water Extractor (Insert)`
 
-`//OutputStack`
+`mods.skyresources.waterextractor.insert.addRecipe(ItemStack output, ItemStack input, int waterIn);`
 
-`mods.skyresources.freezer.removeRecipe(<minecraft:dirt:1>);`
-
-` `
-
-`//Crucible`
-
-`//OutputFluid, inputStack`
-
-`mods.skyresources.crucible.addRecipe(<liquid:lava> * 400, <minecraft:stone>);`
-
-`//OutputFluid`
-
-`mods.skyresources.crucible.removeRecipe(<liquid:lava> * 200);`
-
-` `
-
-`//Water Extractor (Insert)`
-
-`//OutputBlock, waterAmount, inputBlock`
-
-`mods.skyresources.waterextractor.insert.addRecipe(<minecraft:log>, 200, <minecraft:cobblestone>);`
-
-`//OutputBlock`
-
-`mods.skyresources.waterextractor.insert.removeRecipe(<minecraft:clay>);`
-
-` `
-
-`//Water Extractor (Extract)`
-
-`//WaterAmount, inputBlock, outputBlock (optional)`
-
-`mods.skyresources.waterextractor.extract.addRecipe(1, <minecraft:sand>, <minecraft:gravel>);`
-
-`//InputBlock, waterAmount`
-
-`mods.skyresources.waterextractor.extract.removeRecipe(<minecraft:leaves>, 50);`
-
-` `
-
-`//Heat Sources`
-
-`//heatBlock, heatValue`
-
-`mods.skyresources.heatsources.addHeatSource(<minecraft:obsidian>, 10);`
-
-`//OutputStack (Doesn't work with blocks that don't have an item form)` 
-
-`mods.skyresources.heatsources.removeHeatSource(<minecraft:torch>);`
-
+`mods.skyresources.waterextractor.insert.removeRecipe(IItemStack output);`
