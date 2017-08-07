@@ -1,4 +1,4 @@
-**Sky Resources adds Minetweaker/CraftTweaker support. This will be updated to latest version (current: 1.12 2.0.18).**
+**Sky Resources adds Minetweaker/CraftTweaker support. This will be updated to latest version (current: _**1.12 2.0.18**_).**
 
 `Cauldron Cleaning`
 
