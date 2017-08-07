@@ -26,7 +26,7 @@
 
 `mods.skyresources.freezer.removeRecipe(ItemStack output);`
 
-`Heat Sources (ONLY works with blocks that have an item form, JEI is buggy right now when removing/adding sources)`
+`Heat Sources (ONLY works with blocks that have an item form)`
 
 `mods.skyresources.heatsources.add(ItemStack stack, int heatValue);`
 
@@ -57,3 +57,15 @@
 `mods.skyresources.waterextractor.insert.addRecipe(ItemStack output, ItemStack input, int waterIn);`
 
 `mods.skyresources.waterextractor.insert.removeRecipe(IItemStack output);`
+
+`Fusion`
+
+`mods.skyresources.fusion.addRecipe(ItemStack output, ItemStack[] input, float catalystUsedPerCraft);`
+
+`mods.skyresources.fusion.removeRecipe(ItemStack output);`
+
+`Catalysts (Fusion)`
+
+`mods.skyresources.catalysts.add(ItemStack stack, float value);`
+
+`mods.skyresources.catalysts.remove(ItemStack stack);`
