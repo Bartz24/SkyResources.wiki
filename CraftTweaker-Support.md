@@ -1,4 +1,4 @@
-**Sky Resources adds Minetweaker/CraftTweaker support. This will be updated to latest version (current: _**1.12 2.1.0**_).**
+**Sky Resources adds Minetweaker/CraftTweaker support. This will be updated to latest version (current: _**1.12 pre-2.2.0**_).**
 
 ## Cauldron Cleaning
 ```
@@ -59,8 +59,8 @@ mods.skyresources.knife.removeRecipe(ItemStack output);
 
 ## Water Extractor (Extract)
 ```
-mods.skyresources.waterextractor.extract.addRecipe(int waterOut, ItemStack output, ItemStack input);
-mods.skyresources.waterextractor.extract.removeRecipe(int waterOut, ItemStack output, ItemStack input);
+mods.skyresources.waterextractor.extract.addRecipe(int waterOut, ItemStack output, ItemStack/OreDict input);
+mods.skyresources.waterextractor.extract.removeRecipe(int waterOut, ItemStack output, ItemStack/OreDict input);
 ```
 
 ## Water Extractor (Insert)
